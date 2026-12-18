@@ -1,0 +1,1 @@
+# Profile Visual Assets
